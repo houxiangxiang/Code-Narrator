@@ -1,0 +1,123 @@
+.code-explainer-container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial;
+}
+
+.subtitle {
+  margin-top: 4px;
+  color: #666;
+  font-size: 14px;
+}
+
+.separator-top-16 {
+  margin-top: 16px;
+}
+
+.separator-top-24 {
+  margin-top: 24px;
+}
+
+.field-label {
+  font-weight: 600;
+}
+
+button {
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.code-pre {
+  background: #111;
+  color: #eee;
+  padding: 16px;
+  border-radius: 8px;
+  white-space: pre-wrap;
+}
+
+.explain-code-button {
+  padding: 10px 18px;
+  border-radius: 10px;
+  border: none;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+
+  background: linear-gradient(135deg, #4f7cff, #6aa8ff);
+  color: white;
+
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+  transition: transform 0.12s ease, box-shadow 0.12s ease, opacity 0.12s ease;
+}
+
+.explain-code-button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.18);
+}
+
+.explain-code-button:active:not(:disabled) {
+  transform: translateY(0px);
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.14);
+}
+
+.explain-code-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.button-container {
+    display: flex;
+    justify-content: flex-end;
+}
+
+#language-select {
+  margin-top: 8px;
+  padding: 6px 12px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+  cursor: pointer;
+
+  color: #222;
+  background-color: #fff;
+}
+
+#language-select:focus {
+  outline: none;
+  border-color: #5a8bff;
+  box-shadow: 0 0 0 2px rgba(79, 123, 255, 0.2);
+}
+
+.editor-wrapper {
+    position: relative;
+    width: 100%;
+    height: 220px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.editor-placeholder {
+    position: absolute;
+    top: 8;
+    left: 8;
+    pointer-events: none;
+    color: #999;
+    font-family: monospace;
+    padding: 12px;
+}
+
+.error-prompt {
+  color: red;
+  margin-top: 16px;
+  font-weight: 600;
+}
